@@ -1,0 +1,9 @@
+name = "ani-redirect-v2"
+main = "src/worker.js"
+compatibility_date = "2025-12-01"
+compatibility_flags = ["global_fetch_strictly_public"]
+workers_dev = true
+
+[vars]
+UPSTREAM_ORIGIN = "https://openani.an-i.workers.dev"
+ALLOWED_VIDEO_HOSTS = "openani.an-i.workers.dev"
